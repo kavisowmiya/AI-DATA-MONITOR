@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Org AI Monitor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Org AI Monitor</h1>
+    <span id="last-update">Loading...</span>
+  </header>
+
+  <!-- KPI metric cards -->
+  <section id="kpi-grid"></section>
+
+  <!-- Charts -->
+  <section class="chart-row">
+    <div class="chart-box">
+      <h2>Live trends</h2>
+      <canvas id="trendChart"></canvas>
+    </div>
+    <div class="chart-box">
+      <h2>Business KPIs</h2>
+      <canvas id="kpiChart"></canvas>
+    </div>
+  </section>
+
+  <!-- AI Chat -->
+  <section id="chat-section">
+    <h2>Ask the AI analyst</h2>
+    <div class="quick-questions">
+      <button class="quick-q">Summarise the current status</button>
+      <button class="quick-q">Is CPU usage too high?</button>
+      <button class="quick-q">Any unusual values right now?</button>
+      <button class="quick-q">How are sales performing today?</button>
+    </div>
+    <div id="chat-messages"></div>
+    <div id="chat-input-row">
+      <input id="chat-input" type="text" placeholder="Ask anything about the data...">
+      <button id="chat-send">Send</button>
+    </div>
+  </section>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

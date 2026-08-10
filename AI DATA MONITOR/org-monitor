@@ -1,0 +1,1 @@
+org-monitor/ index.html ← main page style.css ← all styling js/ data.js ← fetches all data sources charts.js ← draws Chart.js graphs chat.js ← handles AI chat gemini.js ← Gemini API wrapper config.js ← your API key + settings
